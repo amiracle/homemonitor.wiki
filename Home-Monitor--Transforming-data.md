@@ -4,7 +4,6 @@ Here is the logic behind the Home Monitor app. All the data that is coming in on
 
 `
 [fios]
-# Make sure that this matches the hostname of your router, fios is just an example. 
 REGEX = fios
 SOURCE_KEY = MetaData:Host
 FORMAT = sourcetype::fios
@@ -14,7 +13,6 @@ What this is doing is using REGEX to match the host of the incoming source, if i
 
 `
 [fios]
-# Make sure that this matches the hostname of your router, fios is just an example. 
 REGEX = HTBDA
 SOURCE_KEY = MetaData:Host
 FORMAT = sourcetype::fios

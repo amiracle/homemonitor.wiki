@@ -6,6 +6,6 @@ Welcome to the home monitor wiki!
 
 * [[Supported Devices]]
 
-* [[Home Monitor Transforming data]]
+* [[Home Monitor  Transforming data]]
 
 * [[How to navigate the App]]

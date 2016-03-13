@@ -1,7 +1,7 @@
 Welcome to the homemonitor wiki!
 
-Configure App
+[[Configure App]]
 
-Supported Devices
+[[Supported Devices]]
 
-How to navigate the App
+[[How to navigate the App]]

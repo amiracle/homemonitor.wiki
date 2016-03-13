@@ -20,9 +20,9 @@ Experimental Views
 - [[Sankey Network Diagram]]
 - [[Pivot]]
 
-[[Map of Connections]]
+Additional Views
 =====
-
+- [[Map of Connections]]
 - [[Search]]
 - [[User Tour]] 
 - [[Help!]]

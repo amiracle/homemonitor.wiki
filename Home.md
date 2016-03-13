@@ -1,6 +1,6 @@
 Welcome to the homemonitor wiki!
 
-[[Setup home | monitor app for Splunk]]
+[[Setup home monitor app for Splunk]]
 
 [[Supported Devices]]
 

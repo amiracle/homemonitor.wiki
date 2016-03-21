@@ -9,3 +9,5 @@ Welcome to the home monitor wiki!
 * [[Home Monitor Transforming data]]
 
 * [[How to navigate the App]]
+
+* [[Troubleshooting Missing Field Extractions]]

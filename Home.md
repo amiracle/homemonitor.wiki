@@ -1,1 +1,13 @@
-Welcome to the homemonitor wiki!
+Welcome to the home monitor wiki!
+
+* [[Setup home monitor app for Splunk]]
+
+* [[Configure home monitor app for Splunk]]
+
+* [[Supported Devices]]
+
+* [[Home Monitor Transforming data]]
+
+* [[How to navigate the App]]
+
+* [[Troubleshooting Missing Field Extractions]]

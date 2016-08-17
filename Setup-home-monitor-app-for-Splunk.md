@@ -16,3 +16,11 @@ By default, installing the home | monitor > app for Splunk will have the UDP 514
 ### Windows 
 
 Make sure to either disable the Windows Firewall or allow for traffic to come into your Splunk server on Windows via protocol UDP / port 514 .
+When Enabling the bandwidth test on Windows, you will need to manually setup the inputs.conf page to enable it.  Your inputs.conf should look like this:
+
+[udp://514]
+disabled = 0
+
+[script://$SPLUNK_HOME\etc\apps\homemonitor\bin\speedtest.bat]
+disabled = 0
+

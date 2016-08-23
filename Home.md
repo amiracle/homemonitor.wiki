@@ -11,3 +11,5 @@ Welcome to the home monitor wiki!
 * [[How to navigate the App]]
 
 * [[Troubleshooting Missing Field Extractions]]
+
+* [[Issues with Setup Page (404 Error) Fix work around]]

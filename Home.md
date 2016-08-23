@@ -12,4 +12,4 @@ Welcome to the home monitor wiki!
 
 * [[Troubleshooting Missing Field Extractions]]
 
-* [[Issues with Setup Page (404 Error) Fix work around]]
+* [[Issues-with-Setup-Page-(404-Error)-Fix---work-around]]

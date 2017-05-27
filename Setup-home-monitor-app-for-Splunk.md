@@ -24,3 +24,4 @@ disabled = 0
 [script://$SPLUNK_HOME\etc\apps\homemonitor\bin\speedtest.bat]
 disabled = 0
 
+[Next Step: Configure Home Monitor](https://github.com/amiracle/homemonitor/wiki/Configure-home-monitor-app-for-Splunk)

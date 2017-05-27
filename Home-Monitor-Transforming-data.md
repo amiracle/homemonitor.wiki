@@ -18,3 +18,5 @@ What this is doing is using REGEX to match the host of the incoming source, if i
     DEST_KEY = MetaData:Sourcetype
 
 Splunk will automatically see the hostname **HTBDA** and know to transform the sourcetype from `syslog` to `fios`.  
+
+[Troubleshooting Missing Field Extracts](http://amiracle19.blogspot.com/p/screenshots.html)

@@ -29,3 +29,5 @@ This tells Splunk, if the source comes in as syslog, let's change the source typ
  In the `transforms.conf`, Splunk will look at the host where the data is coming from and then try to match based on the REGEX entry.  Since the name of our example router is asus.home.com, it will match  the `asus` and automatically replace syslog with asus as the source type in Splunk. 
 
 If your device's hostname is different than the manufacture of your device then simply replace the REGEX = asus, with the hostname of your device. Make sure to make this change to the transforms.conf file in your local directory : `$SPLUNK_HOME/etc/apps/homemonitor/local/transforms.conf`
+
+[Next Step : Understanding Transforming Data](https://github.com/amiracle/homemonitor/wiki/Home-Monitor-Transforming-data)

@@ -14,17 +14,17 @@ sourcetype: syslog
 
 When the Splunk server receives the data, it will look at the feed and then look at the configuration files (`transforms.conf` then the `props.conf`). Let's look at the first line in the `props.conf` file :
 
-`[syslog]`
-`TRANSFORMS-changesourcetype = asus, fios, link sys, mikro, netgear, openwrt, pfsense, quantum, sophos, skyhub, tomato`
+    `[syslog]`
+    `TRANSFORMS-changesourcetype = asus, fios, link sys, mikro, netgear, openwrt, pfsense, quantum, sophos, skyhub, tomato`
 
 This tells Splunk, if the source comes in as syslog, let's change the source type to one of the following types.  It then references the transforms.conf file to make the appropriate change.  Let's look at the `asus` entry in the `transforms.conf` :
 
-`[asus]`
-`# Make sure that this matches the hostname of your router, asus is just an example.`
-`REGEX = asus`
-`SOURCE_KEY = MetaData:Host`
-`FORMAT = sourcetype::asus`
-`DEST_KEY = MetaData:Sourcetype`
+    `[asus]`
+    `# Make sure that this matches the hostname of your router, asus is just an example.`
+    `REGEX = asus`
+    `SOURCE_KEY = MetaData:Host`
+    `FORMAT = sourcetype::asus`
+    `DEST_KEY = MetaData:Sourcetype`
 
  In the `transforms.conf`, Splunk will look at the host where the data is coming from and then try to match based on the REGEX entry.  Since the name of our example router is asus.home.com, it will match  the `asus` and automatically replace syslog with asus as the source type in Splunk. 
 

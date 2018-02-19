@@ -13,3 +13,5 @@ Welcome to the home monitor wiki!
 * [[Troubleshooting Missing Field Extractions]]
 
 * [[Issues-with-Setup-Page-(404-Error)-Fix---work-around]]
+
+* [[Windows-10-and-Splunk-Enabling-syslog-UDP-514]]
